@@ -2,13 +2,32 @@
 
 # Genesis Charter Lab
 
-Give public planner and worker role text a measured, reversible lifecycle: stage and hash a candidate, preregister paired benchmarks, record verifier-checked evidence, promote only when the frozen rules are met, and roll back with a reason when needed.
+Test a change to **what an AI planner or worker is told to do** before making it the team default. Keep the old wording available so you can switch back.
 
 **Hash-bound candidates.** **Preregistered train and holdout evidence.** **Reversible promotion.**
 
 [Problem and fit](#problem-and-fit) · [Workflow](#workflow) · [Quickstart](#quickstart) · [API](#api) · [Limits](#limits-and-boundaries) · [Verification](#verification) · [Related projects](#related-projects)
 
 [![Node >=20](https://img.shields.io/badge/node-%3E=20-339933.svg)](https://nodejs.org/) [![MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+## Should the new instructions become the default?
+
+The example planner gets a new rule about when to stop. The team sets a 5% improvement target first. In the demo’s invented scores, the planner moves from 10 to 11 on three practice tasks and a fourth task kept aside, with no regressions. That clears the rule for promotion.
+
+- **Compare instructions** — Try a shorter handoff and measure the tokens used on matching tasks. Define the threshold before reviewing results.
+- **Undo a change** — Restore a previous version with a recorded reason. The team can trace which instructions were active when a problem appeared.
+
+> [!TIP]
+> Run `node examples/demo.cjs`. Look for `promoted` and four pieces of evidence, then read the [test for a missing fourth result](test/charter-lab.test.cjs).
+
+You provide the evaluations and a way to verify them. Promotion changes the saved role instructions and leaves the model’s weights untouched.
+
+<details>
+<summary><strong>Technical overview</strong></summary>
+
+Give public planner and worker role text a measured, reversible lifecycle: stage and hash a candidate, preregister paired benchmarks, record verifier-checked evidence, promote only when the frozen rules are met, and roll back with a reason when needed.
+
+</details>
 
 <picture>
   <source media="(max-width: 600px)" srcset="docs/flow-compact.svg">
