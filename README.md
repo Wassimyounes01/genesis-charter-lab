@@ -1,3 +1,8 @@
+> [!NOTE]
+> **Moved to `genesis-suite`.** Keep your current installation. For updates and new issues, use the maintained project. This repository preserves the previous version and its history.
+>
+> **[Open genesis-suite](../../../../genesis-suite/tree/codex/initial-release/modules/genesis-charter-lab)** · [Download this component only](../../../../genesis-suite/releases/download/standalone-2026.12/genesis-charter-lab.zip)
+
 ![Charter Lab](docs/cover-v2.svg)
 
 # Genesis Charter Lab
@@ -62,8 +67,7 @@ The evaluator rules are public and frozen: allowed metrics are `quality` and `to
 The repository has no runtime dependencies. Node 20 or newer is required.
 
 ```sh
-git clone https://github.com/Wassimyounes01/genesis-charter-lab.git
-cd genesis-charter-lab
+# Open a terminal inside the extracted project folder.
 npm test
 npm run demo
 ```
@@ -141,9 +145,8 @@ The tests cover hash-bound staging, preregistration requirements, three-train pl
 
 ## Related projects
 
-- [genesis-review-gate](https://github.com/Wassimyounes01/genesis-review-gate) produces strict artifact review receipts.
-- [genesis-prompt-kit](https://github.com/Wassimyounes01/genesis-prompt-kit) packages bounded prompt inputs.
-- [genesis-suite](https://github.com/Wassimyounes01/genesis-suite) groups the public Genesis components.
+- **genesis-review-gate** produces strict artifact review receipts.
+- **genesis-prompt-kit** packages bounded prompt inputs.
+- **genesis-suite** groups the public Genesis components.
 
 See [examples/demo.cjs](examples/demo.cjs), [index.cjs](index.cjs), and [test/charter-lab.test.cjs](test/charter-lab.test.cjs) for the runnable example and executable contract.
-
